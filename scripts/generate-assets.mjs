@@ -135,6 +135,10 @@ function fmtNum(n) {
 
 function renderHero(mode, chibiDataUri) {
   const t = THEMES[mode];
+  const cardY = 106;
+  const cardH = 212;
+  const totalH = cardY + cardH + 2;
+
   const tags = [
     { label: "TypeScript", w: 76 },
     { label: "Next.js", w: 58 },
@@ -151,20 +155,20 @@ function renderHero(mode, chibiDataUri) {
       curX += tag.w + 8;
       return `
       <g>
-        <rect x="${x}" y="166" width="${tag.w}" height="24" rx="12" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
-        <text x="${x + tag.w / 2}" y="182" text-anchor="middle" font-size="11" font-weight="500" fill="${t.pillText}" class="mono">${esc(tag.label)}</text>
+        <rect x="${x}" y="${cardY + 156}" width="${tag.w}" height="24" rx="12" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
+        <text x="${x + tag.w / 2}" y="${cardY + 172}" text-anchor="middle" font-size="11" font-weight="500" fill="${t.pillText}" class="mono">${esc(tag.label)}</text>
       </g>`;
     })
     .join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="226" viewBox="0 0 860 226" fill="none" role="img" aria-label="AzMilabo profile header">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="${totalH}" viewBox="0 0 860 ${totalH}" fill="none" role="img" aria-label="AzMilabo profile header">
   <defs>
     <pattern id="dot-grid-${mode}" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="${t.grid}" />
     </pattern>
-    <radialGradient id="ambient-${mode}" cx="78%" cy="50%" r="48%">
-      <stop offset="0%" stop-color="${t.accent}" stop-opacity="${mode === "dark" ? "0.22" : "0.12"}" />
-      <stop offset="55%" stop-color="${t.accent3}" stop-opacity="${mode === "dark" ? "0.08" : "0.05"}" />
+    <radialGradient id="ambient-${mode}" cx="78%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="${t.accent}" stop-opacity="${mode === "dark" ? "0.20" : "0.10"}" />
+      <stop offset="55%" stop-color="${t.accent3}" stop-opacity="${mode === "dark" ? "0.07" : "0.04"}" />
       <stop offset="100%" stop-color="${t.cardBg}" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="accent-line-${mode}" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -173,8 +177,12 @@ function renderHero(mode, chibiDataUri) {
       <stop offset="70%" stop-color="${t.accent3}" stop-opacity="0.7" />
       <stop offset="100%" stop-color="${t.accent2}" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="edge-grad-${mode}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.accent}" />
+      <stop offset="100%" stop-color="${t.accent3}" />
+    </linearGradient>
     <clipPath id="hero-clip-${mode}">
-      <rect x="0.5" y="0.5" width="859" height="225" rx="14" />
+      <rect x="0.5" y="${cardY + 0.5}" width="859" height="${cardH - 1}" rx="14" />
     </clipPath>
   </defs>
 
@@ -206,33 +214,33 @@ function renderHero(mode, chibiDataUri) {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes chibiFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    @keyframes shadowBreath {
-      0%, 100% { opacity: 0.32; transform: scaleX(1); }
-      50% { opacity: 0.18; transform: scaleX(0.9); }
+    @keyframes peekBreath {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(1.018); }
     }
     @keyframes nodeFloatA {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-3px); }
+      50% { transform: translateY(-2.5px); }
     }
     @keyframes nodeFloatB {
       0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(3px); }
+      50% { transform: translateY(2.5px); }
+    }
+    @keyframes corePulse {
+      0%, 100% { stroke-opacity: 0.28; }
+      50% { stroke-opacity: 0.75; }
     }
     @keyframes twinkle {
-      0%, 100% { opacity: 0.3; transform: scale(0.85); }
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
       50% { opacity: 1; transform: scale(1.15); }
     }
 
     .status-dot { animation: pulseDot 2.4s ease-in-out infinite; }
     .status-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.4s ease-out infinite; }
     .cursor { animation: blink 1.1s step-end infinite; }
-    .orbit { transform-box: fill-box; transform-origin: center; animation: slowSpin 42s linear infinite; }
-    .chibi-float { animation: chibiFloat 4.2s ease-in-out infinite; }
-    .chibi-shadow { transform-box: fill-box; transform-origin: center; animation: shadowBreath 4.2s ease-in-out infinite; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: slowSpin 38s linear infinite; }
+    .core-ring { animation: corePulse 3s ease-in-out infinite; }
+    .chibi-peek { transform-origin: 704px ${cardY + 1}px; animation: peekBreath 3.8s ease-in-out infinite; }
     .flow-a { stroke-dasharray: 22 95; animation: flowForward 2.5s linear infinite; }
     .flow-b { stroke-dasharray: 22 95; animation: flowReverse 3.0s linear infinite; }
     .flow-c { stroke-dasharray: 20 97; animation: flowForward 3.4s linear infinite; }
@@ -243,88 +251,90 @@ function renderHero(mode, chibiDataUri) {
     .star-2 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.6s ease-in-out 1.2s infinite; }
   </style>
 
+  <!-- Main Hero Card Body (starts at y=${cardY} so chibi peeks cleanly over top border) -->
   <g clip-path="url(#hero-clip-${mode})">
-    <rect x="0.5" y="0.5" width="859" height="225" rx="14" fill="${t.cardBg}" />
-    <rect x="0" y="0" width="860" height="226" fill="url(#dot-grid-${mode})" />
-    <rect x="0" y="0" width="860" height="226" fill="url(#ambient-${mode})" />
-    <rect x="40" y="0.5" width="780" height="1.5" fill="url(#accent-line-${mode})" />
+    <rect x="0.5" y="${cardY + 0.5}" width="859" height="${cardH - 1}" rx="14" fill="${t.cardBg}" />
+    <rect x="0" y="${cardY}" width="860" height="${cardH}" fill="url(#dot-grid-${mode})" />
+    <rect x="0" y="${cardY}" width="860" height="${cardH}" fill="url(#ambient-${mode})" />
+    <rect x="40" y="${cardY + 0.5}" width="780" height="1.5" fill="url(#accent-line-${mode})" />
 
     <!-- Left Content -->
     <g>
-      <rect x="36" y="34" width="178" height="24" rx="12" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1" />
-      <circle cx="51" cy="46" r="3.5" fill="none" stroke="${t.accent2}" stroke-width="1.2" class="status-ring" />
-      <circle cx="51" cy="46" r="3.5" fill="${t.accent2}" class="status-dot" />
-      <text x="64" y="50" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="${t.subtext}" class="mono">BUILDING AI AGENTS</text>
+      <rect x="36" y="${cardY + 28}" width="178" height="24" rx="12" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1" />
+      <circle cx="51" cy="${cardY + 40}" r="3.5" fill="none" stroke="${t.accent2}" stroke-width="1.2" class="status-ring" />
+      <circle cx="51" cy="${cardY + 40}" r="3.5" fill="${t.accent2}" class="status-dot" />
+      <text x="64" y="${cardY + 44}" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="${t.subtext}" class="mono">BUILDING AI AGENTS</text>
     </g>
 
     <g>
-      <text x="36" y="104" font-size="36" font-weight="700" letter-spacing="-0.8" fill="${t.text}" class="sans">AzMilabo</text>
-      <text x="198" y="104" font-size="21" font-weight="400" fill="${t.muted}" class="mono">/ gotobed</text>
-      <rect x="322" y="83" width="2.5" height="24" rx="1" fill="${t.accent}" class="cursor" />
+      <text x="36" y="${cardY + 96}" font-size="36" font-weight="700" letter-spacing="-0.8" fill="${t.text}" class="sans">AzMilabo</text>
+      <text x="198" y="${cardY + 96}" font-size="21" font-weight="400" fill="${t.muted}" class="mono">/ gotobed</text>
+      <rect x="322" y="${cardY + 75}" width="2.5" height="24" rx="1" fill="${t.accent}" class="cursor" />
     </g>
 
-    <text x="36" y="136" font-size="14" fill="${t.subtext}" class="sans">Full-stack &amp; AI agent engineer · Building Along-agent &amp; Lorelum</text>
+    <text x="36" y="${cardY + 128}" font-size="14" fill="${t.subtext}" class="sans">Full-stack &amp; AI agent engineer · Building Along-agent &amp; Lorelum</text>
 
     ${pills}
 
-    <!-- Right Chibi Mascot + Orbiting Agent Matrix -->
-    <g transform="translate(494, 0)">
-      <!-- Background orbital rings centered behind chibi -->
-      <circle cx="182" cy="114" r="76" fill="none" stroke="${t.border}" stroke-width="1" stroke-dasharray="4 6" class="orbit" />
-      <circle cx="182" cy="114" r="108" fill="none" stroke="${t.border}" stroke-width="1" stroke-opacity="0.45" />
+    <!-- Right Animated Agent Topology (neatly inside card below peeking mascot) -->
+    <g transform="translate(520, ${cardY + 18})">
+      <circle cx="170" cy="92" r="58" fill="none" stroke="${t.border}" stroke-width="1" stroke-dasharray="4 6" class="orbit" />
+      <circle cx="170" cy="92" r="88" fill="none" stroke="${t.border}" stroke-width="1" stroke-opacity="0.5" />
 
-      <!-- Connecting curves from orbiting nodes to mascot -->
-      <path d="M 182 114 C 132 114, 108 54, 62 48" stroke="${t.border}" stroke-width="1.3" fill="none" />
-      <path d="M 182 114 C 232 114, 256 54, 300 48" stroke="${t.border}" stroke-width="1.3" fill="none" />
-      <path d="M 182 114 C 132 114, 108 172, 62 178" stroke="${t.border}" stroke-width="1.3" fill="none" />
-      <path d="M 182 114 C 232 114, 256 172, 300 178" stroke="${t.border}" stroke-width="1.3" fill="none" />
+      <path d="M 170 92 C 130 92, 114 52, 74 46" stroke="${t.border}" stroke-width="1.4" fill="none" />
+      <path d="M 170 92 C 210 92, 224 48, 266 46" stroke="${t.border}" stroke-width="1.4" fill="none" />
+      <path d="M 170 92 C 128 92, 112 134, 74 140" stroke="${t.border}" stroke-width="1.4" fill="none" />
+      <path d="M 170 92 C 212 92, 226 136, 266 140" stroke="${t.border}" stroke-width="1.4" fill="none" />
 
-      <!-- Flowing data pulses -->
-      <path d="M 182 114 C 132 114, 108 54, 62 48" stroke="${t.accent}" stroke-width="2" stroke-linecap="round" fill="none" class="flow-a" />
-      <path d="M 182 114 C 232 114, 256 54, 300 48" stroke="${t.accent3}" stroke-width="2" stroke-linecap="round" fill="none" class="flow-b" />
-      <path d="M 182 114 C 132 114, 108 172, 62 178" stroke="${t.accent2}" stroke-width="2" stroke-linecap="round" fill="none" class="flow-c" />
-      <path d="M 182 114 C 232 114, 256 172, 300 178" stroke="${t.accent}" stroke-width="2" stroke-linecap="round" fill="none" class="flow-d" />
+      <path d="M 170 92 C 130 92, 114 52, 74 46" stroke="${t.accent}" stroke-width="2.1" stroke-linecap="round" fill="none" class="flow-a" />
+      <path d="M 170 92 C 210 92, 224 48, 266 46" stroke="${t.accent3}" stroke-width="2.1" stroke-linecap="round" fill="none" class="flow-b" />
+      <path d="M 170 92 C 128 92, 112 134, 74 140" stroke="${t.accent2}" stroke-width="2.1" stroke-linecap="round" fill="none" class="flow-c" />
+      <path d="M 170 92 C 212 92, 226 136, 266 140" stroke="${t.accent}" stroke-width="2.1" stroke-linecap="round" fill="none" class="flow-d" />
 
-      <!-- Orbiting mini agent pills -->
       <g class="float-a">
-        <rect x="14" y="32" width="60" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="26" cy="45" r="2.8" fill="${t.accent}" />
-        <text x="35" y="49" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Web</text>
+        <rect x="28" y="32" width="64" height="28" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.15" />
+        <circle cx="41" cy="46" r="2.8" fill="${t.accent}" />
+        <text x="51" y="50" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Web</text>
       </g>
 
       <g class="float-b">
-        <rect x="278" y="32" width="68" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="290" cy="45" r="2.8" fill="${t.accent3}" />
-        <text x="299" y="49" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Tools</text>
+        <rect x="244" y="32" width="74" height="28" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.15" />
+        <circle cx="257" cy="46" r="2.8" fill="${t.accent3}" />
+        <text x="267" y="50" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Tools</text>
       </g>
 
       <g class="float-b">
-        <rect x="6" y="166" width="76" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="18" cy="179" r="2.8" fill="${t.accent2}" />
-        <text x="27" y="183" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Memory</text>
+        <rect x="16" y="126" width="88" height="28" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.15" />
+        <circle cx="29" cy="140" r="2.8" fill="${t.accent2}" />
+        <text x="39" y="144" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Memory</text>
       </g>
 
       <g class="float-a">
-        <rect x="270" y="166" width="80" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="282" cy="179" r="2.8" fill="${t.accent}" />
-        <text x="291" y="183" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Desktop</text>
+        <rect x="236" y="126" width="86" height="28" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.15" />
+        <circle cx="249" cy="140" r="2.8" fill="${t.accent}" />
+        <text x="259" y="144" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Desktop</text>
       </g>
 
-      <!-- Twinkling subtle accent stars -->
-      <path d="M 98 118 L 100 123 L 105 125 L 100 127 L 98 132 L 96 127 L 91 125 L 96 123 Z" fill="${t.accent}" class="star-1" />
-      <path d="M 274 114 L 275.5 117.5 L 279 119 L 275.5 120.5 L 274 124 L 272.5 120.5 L 269 119 L 272.5 117.5 Z" fill="${t.accent2}" class="star-2" />
-
-      <!-- Ground shadow breathing with chibi float -->
-      <ellipse cx="182" cy="208" rx="46" ry="6" fill="${mode === "dark" ? "#000000" : "#64748b"}" class="chibi-shadow" />
-
-      <!-- Floating Anime Chibi Girl -->
-      <g class="chibi-float">
-        <image href="${chibiDataUri}" x="102" y="14" width="160" height="193" preserveAspectRatio="xMidYMid meet" />
+      <g>
+        <circle cx="170" cy="92" r="30" fill="${t.nodeCoreBg}" stroke="url(#edge-grad-${mode})" stroke-width="1.8" />
+        <circle cx="170" cy="92" r="23" fill="none" stroke="${t.accent}" stroke-width="1.1" class="core-ring" />
+        <text x="170" y="89" text-anchor="middle" font-size="10.5" font-weight="700" fill="${t.text}" class="mono">AGENT</text>
+        <text x="170" y="102" text-anchor="middle" font-size="9" fill="${t.accent}" class="mono">CORE</text>
       </g>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="859" height="225" rx="14" fill="none" stroke="${t.border}" stroke-width="1" />
+  <!-- Crisp card border drawn BEFORE mascot so her hands overlap right onto the top border -->
+  <rect x="0.5" y="${cardY + 0.5}" width="859" height="${cardH - 1}" rx="14" fill="none" stroke="${t.border}" stroke-width="1" />
+
+  <!-- Subtle sparkles floating beside the peeking chibi girl -->
+  <path d="M 612 44 L 614 49 L 619 51 L 614 53 L 612 58 L 610 53 L 605 51 L 610 49 Z" fill="${t.accent}" class="star-1" />
+  <path d="M 792 38 L 793.5 41.5 L 797 43 L 793.5 44.5 L 792 48 L 790.5 44.5 L 787 43 L 790.5 41.5 Z" fill="${t.accent3}" class="star-2" />
+
+  <!-- Anime Chibi Girl Peeking Over the Top Border (ledge aligned at y=${cardY}) -->
+  <g class="chibi-peek">
+    <image href="${chibiDataUri}" x="624" y="2" width="150" height="116" preserveAspectRatio="xMidYMid meet" />
+  </g>
 </svg>
 `;
 }
