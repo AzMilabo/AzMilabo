@@ -49,11 +49,11 @@
     </g>
     <g>
       <text x="440" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#768390" class="mono">PULL REQUESTS</text>
-      <text x="440" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#8250df" class="sans">447</text>
+      <text x="440" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#8250df" class="sans">472</text>
     </g>
     <g>
       <text x="642" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#768390" class="mono">ISSUES</text>
-      <text x="642" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#1f2328" class="sans">207</text>
+      <text x="642" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#1f2328" class="sans">228</text>
     </g>
   <line x1="24" y1="84" x2="836" y2="84" stroke="#d8dee4" stroke-width="1" />
 

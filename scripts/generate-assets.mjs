@@ -287,39 +287,39 @@ function renderHero(mode, chibiDataUri) {
 
       <!-- Orbiting mini agent pills -->
       <g class="float-a">
-        <rect x="24" y="34" width="60" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="36" cy="47" r="2.8" fill="${t.accent}" />
-        <text x="45" y="51" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Web</text>
+        <rect x="14" y="32" width="60" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
+        <circle cx="26" cy="45" r="2.8" fill="${t.accent}" />
+        <text x="35" y="49" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Web</text>
       </g>
 
       <g class="float-b">
-        <rect x="272" y="34" width="68" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="284" cy="47" r="2.8" fill="${t.accent3}" />
-        <text x="293" y="51" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Tools</text>
+        <rect x="278" y="32" width="68" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
+        <circle cx="290" cy="45" r="2.8" fill="${t.accent3}" />
+        <text x="299" y="49" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Tools</text>
       </g>
 
       <g class="float-b">
-        <rect x="12" y="164" width="76" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="24" cy="177" r="2.8" fill="${t.accent2}" />
-        <text x="33" y="181" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Memory</text>
+        <rect x="6" y="166" width="76" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
+        <circle cx="18" cy="179" r="2.8" fill="${t.accent2}" />
+        <text x="27" y="183" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Memory</text>
       </g>
 
       <g class="float-a">
-        <rect x="266" y="164" width="80" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
-        <circle cx="278" cy="177" r="2.8" fill="${t.accent}" />
-        <text x="287" y="181" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Desktop</text>
+        <rect x="270" y="166" width="80" height="26" rx="8" fill="${t.nodeBg}" stroke="${t.border}" stroke-width="1.1" />
+        <circle cx="282" cy="179" r="2.8" fill="${t.accent}" />
+        <text x="291" y="183" font-size="10.5" font-weight="600" fill="${t.text}" class="mono">Desktop</text>
       </g>
 
       <!-- Twinkling subtle accent stars -->
-      <path d="M 118 76 L 120 81 L 125 83 L 120 85 L 118 90 L 116 85 L 111 83 L 116 81 Z" fill="${t.accent}" class="star-1" />
-      <path d="M 264 118 L 265.5 121.5 L 269 123 L 265.5 124.5 L 264 128 L 262.5 124.5 L 259 123 L 262.5 121.5 Z" fill="${t.accent2}" class="star-2" />
+      <path d="M 98 118 L 100 123 L 105 125 L 100 127 L 98 132 L 96 127 L 91 125 L 96 123 Z" fill="${t.accent}" class="star-1" />
+      <path d="M 274 114 L 275.5 117.5 L 279 119 L 275.5 120.5 L 274 124 L 272.5 120.5 L 269 119 L 272.5 117.5 Z" fill="${t.accent2}" class="star-2" />
 
       <!-- Ground shadow breathing with chibi float -->
-      <ellipse cx="182" cy="206" rx="48" ry="6.5" fill="${mode === "dark" ? "#000000" : "#64748b"}" class="chibi-shadow" />
+      <ellipse cx="182" cy="208" rx="46" ry="6" fill="${mode === "dark" ? "#000000" : "#64748b"}" class="chibi-shadow" />
 
-      <!-- Floating Anime Chibi Character -->
+      <!-- Floating Anime Chibi Girl -->
       <g class="chibi-float">
-        <image href="${chibiDataUri}" x="116" y="16" width="134" height="188" preserveAspectRatio="xMidYMid meet" />
+        <image href="${chibiDataUri}" x="102" y="14" width="160" height="193" preserveAspectRatio="xMidYMid meet" />
       </g>
     </g>
   </g>
