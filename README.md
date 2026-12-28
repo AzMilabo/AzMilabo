@@ -1,7 +1,10 @@
-### Hi, I'm gotobed (`AzMilabo`)
-
-Full-stack & AI agent engineer based in China.  
-Building reliable agent workflows, developer tooling, and web/desktop products.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="AzMilabo" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
 #### Selected Work
 
@@ -10,6 +13,10 @@ Building reliable agent workflows, developer tooling, and web/desktop products.
 - **[Lumen UI](https://github.com/lorelum/lumen-ui)** — React 19 UI library built on Base UI and Tailwind CSS v4.
 - **[QuantAgent](https://github.com/BqLee-AI/QuantAgent)** — Multi-agent quantitative research workflow in Python.
 
-#### Stack
-
-`TypeScript` · `Next.js` · `React` · `Bun` · `Electron` · `Python` · `Go` · `PostgreSQL`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dashboard-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/dashboard-light.svg" />
+    <img alt="AzMilabo GitHub Activity Dashboard" src="./assets/dashboard-dark.svg" width="100%" />
+  </picture>
+</p>
