@@ -1,0 +1,27 @@
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    # Run once every day at 02:00 UTC (10:00 UTC+8)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          # Add a repo-scoped PAT secret named PAT if you also want private/org stats included
+          GITHUB_TOKEN: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
+          UTC_OFFSET: 8
+          AUTO_PUSH: true
+          THEME: "tokyonight"
