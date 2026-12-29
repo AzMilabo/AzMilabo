@@ -41,19 +41,19 @@
   
     <g>
       <text x="36" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#6e7681" class="mono">CONTRIBUTIONS (1Y)</text>
-      <text x="36" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#58a6ff" class="sans">1,256</text>
+      <text x="36" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#58a6ff" class="sans">1,343</text>
     </g>
     <g>
       <text x="238" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#6e7681" class="mono">COMMITS (1Y)</text>
-      <text x="238" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#3fb950" class="sans">589</text>
+      <text x="238" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#3fb950" class="sans">627</text>
     </g>
     <g>
       <text x="440" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#6e7681" class="mono">PULL REQUESTS</text>
-      <text x="440" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#a371f7" class="sans">472</text>
+      <text x="440" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#a371f7" class="sans">488</text>
     </g>
     <g>
       <text x="642" y="38" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#6e7681" class="mono">ISSUES</text>
-      <text x="642" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#e6edf3" class="sans">228</text>
+      <text x="642" y="66" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#e6edf3" class="sans">215</text>
     </g>
   <line x1="24" y1="84" x2="836" y2="84" stroke="#232c3a" stroke-width="1" />
 
@@ -64,17 +64,17 @@
   <text x="36" y="108" font-size="11" font-weight="600" letter-spacing="0.6" fill="#8b949e" class="mono">MONTHLY ACTIVITY · LAST 12M</text>
   
       <line x1="36" y1="124.0" x2="432" y2="124.0" stroke="#1d2633" stroke-width="1" stroke-dasharray="3 4" />
-      <text x="446" y="127.5" font-size="9.5" fill="#6e7681" class="mono">500</text>
+      <text x="446" y="127.5" font-size="9.5" fill="#6e7681" class="mono">600</text>
       <line x1="36" y1="176.0" x2="432" y2="176.0" stroke="#1d2633" stroke-width="1" stroke-dasharray="3 4" />
-      <text x="446" y="179.5" font-size="9.5" fill="#6e7681" class="mono">250</text>
+      <text x="446" y="179.5" font-size="9.5" fill="#6e7681" class="mono">300</text>
       <line x1="36" y1="228.0" x2="432" y2="228.0" stroke="#1d2633" stroke-width="1" stroke-dasharray="" />
       <text x="446" y="231.5" font-size="9.5" fill="#6e7681" class="mono">0</text>
-  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 226.8, 108.0 226.5 C 120.0 226.3, 132.0 228.0, 144.0 226.5 C 156.0 223.6, 168.0 209.5, 180.0 208.7 C 192.0 207.8, 204.0 225.4, 216.0 221.6 C 228.0 217.7, 240.0 184.5, 252.0 185.4 C 264.0 186.3, 276.0 222.6, 288.0 227.0 C 300.0 228.0, 312.0 217.1, 324.0 211.6 C 336.0 206.0, 348.0 198.2, 360.0 193.5 C 372.0 188.7, 384.0 192.8, 396.0 183.1 C 408.0 173.3, 426.0 143.0, 432.0 135.0 L 432.0 228.0 L 36.0 228.0 Z" fill="url(#spark-fill-dark)" />
-  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 226.8, 108.0 226.5 C 120.0 226.3, 132.0 228.0, 144.0 226.5 C 156.0 223.6, 168.0 209.5, 180.0 208.7 C 192.0 207.8, 204.0 225.4, 216.0 221.6 C 228.0 217.7, 240.0 184.5, 252.0 185.4 C 264.0 186.3, 276.0 222.6, 288.0 227.0 C 300.0 228.0, 312.0 217.1, 324.0 211.6 C 336.0 206.0, 348.0 198.2, 360.0 193.5 C 372.0 188.7, 384.0 192.8, 396.0 183.1 C 408.0 173.3, 426.0 143.0, 432.0 135.0" fill="none" stroke="url(#spark-stroke-dark)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 226.8, 108.0 226.5 C 120.0 226.3, 132.0 228.0, 144.0 226.5 C 156.0 223.6, 168.0 209.5, 180.0 208.7 C 192.0 207.8, 204.0 225.4, 216.0 221.6 C 228.0 217.7, 240.0 184.5, 252.0 185.4 C 264.0 186.3, 276.0 222.6, 288.0 227.0 C 300.0 228.0, 312.0 217.1, 324.0 211.6 C 336.0 206.0, 348.0 198.2, 360.0 193.5 C 372.0 188.7, 384.0 192.8, 396.0 183.1 C 408.0 173.3, 426.0 143.0, 432.0 135.0" fill="none" stroke="#a5d6ff" stroke-width="2.8" stroke-linecap="round" class="spark-pulse" />
-  <circle cx="108.0" cy="226.5" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="144.0" cy="226.5" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="180.0" cy="208.7" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="216.0" cy="221.6" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="252.0" cy="185.4" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="288.0" cy="227.0" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="324.0" cy="211.6" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="360.0" cy="193.5" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="396.0" cy="183.1" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" />
-  <circle cx="432.0" cy="135.0" r="4" fill="none" stroke="#3fb950" stroke-width="1.5" class="beacon" />
-  <circle cx="432.0" cy="135.0" r="4" fill="#3fb950" stroke="#11161f" stroke-width="1.5" />
+  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 227.0, 108.0 226.8 C 120.0 226.6, 132.0 228.0, 144.0 226.8 C 156.0 224.3, 168.0 212.6, 180.0 211.9 C 192.0 211.2, 204.0 225.9, 216.0 222.6 C 228.0 219.4, 240.0 191.7, 252.0 192.5 C 264.0 193.2, 276.0 223.5, 288.0 227.1 C 300.0 228.0, 312.0 219.0, 324.0 214.3 C 336.0 209.7, 348.0 203.2, 360.0 199.2 C 372.0 195.3, 384.0 201.2, 396.0 190.6 C 408.0 179.9, 426.0 144.6, 432.0 135.4 L 432.0 228.0 L 36.0 228.0 Z" fill="url(#spark-fill-dark)" />
+  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 227.0, 108.0 226.8 C 120.0 226.6, 132.0 228.0, 144.0 226.8 C 156.0 224.3, 168.0 212.6, 180.0 211.9 C 192.0 211.2, 204.0 225.9, 216.0 222.6 C 228.0 219.4, 240.0 191.7, 252.0 192.5 C 264.0 193.2, 276.0 223.5, 288.0 227.1 C 300.0 228.0, 312.0 219.0, 324.0 214.3 C 336.0 209.7, 348.0 203.2, 360.0 199.2 C 372.0 195.3, 384.0 201.2, 396.0 190.6 C 408.0 179.9, 426.0 144.6, 432.0 135.4" fill="none" stroke="url(#spark-stroke-dark)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 36.0 228.0 C 42.0 228.0, 60.0 228.0, 72.0 228.0 C 84.0 227.8, 96.0 227.0, 108.0 226.8 C 120.0 226.6, 132.0 228.0, 144.0 226.8 C 156.0 224.3, 168.0 212.6, 180.0 211.9 C 192.0 211.2, 204.0 225.9, 216.0 222.6 C 228.0 219.4, 240.0 191.7, 252.0 192.5 C 264.0 193.2, 276.0 223.5, 288.0 227.1 C 300.0 228.0, 312.0 219.0, 324.0 214.3 C 336.0 209.7, 348.0 203.2, 360.0 199.2 C 372.0 195.3, 384.0 201.2, 396.0 190.6 C 408.0 179.9, 426.0 144.6, 432.0 135.4" fill="none" stroke="#a5d6ff" stroke-width="2.8" stroke-linecap="round" class="spark-pulse" />
+  <circle cx="108.0" cy="226.8" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="144.0" cy="226.8" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="180.0" cy="211.9" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="216.0" cy="222.6" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="252.0" cy="192.5" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="288.0" cy="227.1" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="324.0" cy="214.3" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="360.0" cy="199.2" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" /><circle cx="396.0" cy="190.6" r="2.2" fill="#58a6ff" stroke="#11161f" stroke-width="1" />
+  <circle cx="432.0" cy="135.4" r="4" fill="none" stroke="#3fb950" stroke-width="1.5" class="beacon" />
+  <circle cx="432.0" cy="135.4" r="4" fill="#3fb950" stroke="#11161f" stroke-width="1.5" />
   <text x="72.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Feb</text><text x="144.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Apr</text><text x="216.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Jun</text><text x="288.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Aug</text><text x="360.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Oct</text><text x="432.0" y="246" text-anchor="middle" font-size="10" fill="#6e7681" class="mono">Dec</text>
 
   <!-- Right: Active Repositories -->
@@ -83,7 +83,7 @@
       <g>
         <circle cx="516" cy="128" r="3.5" fill="#3178c6" />
         <text x="527" y="132" font-size="11.5" font-weight="600" fill="#e6edf3" class="mono">Along-agent</text>
-        <text x="824" y="132" text-anchor="end" font-size="11" fill="#8b949e" class="mono">318 commits</text>
+        <text x="824" y="132" text-anchor="end" font-size="11" fill="#8b949e" class="mono">355 commits</text>
         <rect x="512" y="138" width="312" height="5.5" rx="2.75" fill="#1b2330" />
         <rect x="512" y="138" width="312" height="5.5" rx="2.75" fill="#3178c6" />
       </g>
@@ -92,27 +92,27 @@
         <text x="527" y="158" font-size="11.5" font-weight="600" fill="#e6edf3" class="mono">QuantAgent</text>
         <text x="824" y="158" text-anchor="end" font-size="11" fill="#8b949e" class="mono">99 commits</text>
         <rect x="512" y="164" width="312" height="5.5" rx="2.75" fill="#1b2330" />
-        <rect x="512" y="164" width="97" height="5.5" rx="2.75" fill="#3572A5" />
+        <rect x="512" y="164" width="87" height="5.5" rx="2.75" fill="#3572A5" />
       </g>
       <g>
         <circle cx="516" cy="180" r="3.5" fill="#3178c6" />
         <text x="527" y="184" font-size="11.5" font-weight="600" fill="#e6edf3" class="mono">lorelum-benchmark</text>
         <text x="824" y="184" text-anchor="end" font-size="11" fill="#8b949e" class="mono">70 commits</text>
         <rect x="512" y="190" width="312" height="5.5" rx="2.75" fill="#1b2330" />
-        <rect x="512" y="190" width="69" height="5.5" rx="2.75" fill="#3178c6" />
+        <rect x="512" y="190" width="62" height="5.5" rx="2.75" fill="#3178c6" />
       </g>
       <g>
         <circle cx="516" cy="206" r="3.5" fill="#3178c6" />
         <text x="527" y="210" font-size="11.5" font-weight="600" fill="#e6edf3" class="mono">AgentBlog</text>
         <text x="824" y="210" text-anchor="end" font-size="11" fill="#8b949e" class="mono">38 commits</text>
         <rect x="512" y="216" width="312" height="5.5" rx="2.75" fill="#1b2330" />
-        <rect x="512" y="216" width="37" height="5.5" rx="2.75" fill="#3178c6" />
+        <rect x="512" y="216" width="33" height="5.5" rx="2.75" fill="#3178c6" />
       </g>
       <g>
         <circle cx="516" cy="232" r="3.5" fill="#3178c6" />
         <text x="527" y="236" font-size="11.5" font-weight="600" fill="#e6edf3" class="mono">lorelum</text>
         <text x="824" y="236" text-anchor="end" font-size="11" fill="#8b949e" class="mono">21 commits</text>
         <rect x="512" y="242" width="312" height="5.5" rx="2.75" fill="#1b2330" />
-        <rect x="512" y="242" width="21" height="5.5" rx="2.75" fill="#3178c6" />
+        <rect x="512" y="242" width="18" height="5.5" rx="2.75" fill="#3178c6" />
       </g>
 </svg>
